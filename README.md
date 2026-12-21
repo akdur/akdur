@@ -1,77 +1,46 @@
 # Arun Kumar Duraipandian
 
-**Principal-level SRE | Distributed SaaS Platforms | AI-Assisted Reliability Engineering**
+**Principal Software & Site Reliability Engineer | Deterministic & Agentic Reliability Systems, Distributed Cloud Platforms (17 years)**
 
-I am a Site Reliability Engineering Professional at IBM with 16+ years across
-site reliability, cloud infrastructure, enterprise platforms, and software-led
-automation. I work hands-on while providing senior technical leadership across
-architecture, production readiness, incident response, resilience, capacity,
-performance, and engineering enablement.
+[LinkedIn](https://www.linkedin.com/in/arunkduraipandian/) · [Email](mailto:arukdpn@gmail.com)
 
-My focus is making complex distributed SaaS systems easier to operate: clear
-reliability targets, observable services, repeatable infrastructure, safer
-changes, faster diagnosis, and automation that engineers trust.
+## Current role
 
-[GitHub](https://github.com/akdur) ·
-[LinkedIn](https://linkedin.com/in/arunkduraipandian/) ·
-[Email](mailto:arukdpn@gmail.com)
+Principal Technical Specialist at Persistent Systems Limited (formerly Principal SRE & Technical Lead at IBM). Continuing Principal-level platform reliability architecture and AI-driven SRE modernization across enterprise multi-cloud SaaS offerings on AWS and IBM Cloud.
 
-## Reliability at scale
+## Engineering thesis
 
-- Support reliability engineering for large-scale distributed SaaS platforms spanning Kubernetes/OpenShift, application, database, identity, and web tiers.
-- Led a portfolio-wide resilience review across alerting, synthetic monitoring, incident workflows, and postmortem quality.
-- Improved SLO governance, production readiness, upgrade safety, and operational response for critical production workloads.
-- Delivered safer platform upgrades across major release cycles while avoiding critical upgrade downtime.
-- Improved operational response through under-five-minute detection and a **20% MTTR improvement**.
+Enforce deterministic software engineering where the decision must be repeatable and auditable: rule-based Python pipelines, async validators, and GitOps / observability-as-code. Apply guardrailed LLM reasoning where investigation requires correlating unstructured evidence: multi-agent MCP incident investigation with namespace isolation, confidence-gated fallback, controlled writes, and an audit ledger.
 
-## Selected engineering impact
+## Featured engineering systems
 
-- Designed an AI-assisted, multi-agent incident investigation approach that reduced validated root-cause analysis from **45-60 minutes to approximately 7 minutes** while expanding evidence collection from 2-3 manual sources to six automated sources.
-- Converted that investigation improvement into over one thousand engineering hours and six-figure estimated annual productivity value, using a conservative loaded engineering-rate model.
-- Built reliability and knowledge automation that reduced manual development effort by **80%** and reached **50%+ adoption** across a 50-engineer organization.
-- Engineer infrastructure and application automation with Go, Python, Terraform, Ansible, GitOps, and self-service workflows for repeatable multi-tenant operations.
-- Lead capacity and performance reviews, vulnerability analysis and remediation, patching, upgrades, disaster recovery, and lifecycle maintenance across infrastructure and application tiers.
+### Deterministic Vulnerability Triage Engine
+Stdlib-only Python. 178 rules, 328 aliases, 22 tests, zero LLM. Classified 19,350 of 19,534 findings (99.1%) across 2,149 devices and 226 tenants. Produced 226 per-tenant JSON patch plans. Runtime under 30 seconds versus 2–4 hours of manual triage.
 
-## Technical leadership
+### Async Post-Maintenance Health Validator
+Python `asyncio`/`aiohttp`. 37 endpoints, concurrency cap 10, timestamped JSON audit output. Adopted across 4 of 6 offerings as recovery verification.
 
-- Lead architecture and design reviews, production-readiness decisions, reliability programs, and multi-workstream platform delivery.
-- Set direction for observability, incident management, infrastructure automation, capacity, performance, resilience, and safe use of AI in operations.
-- Mentor engineers through design sessions, implementation reviews, incident analysis, and adoption of better engineering practices.
-- Translate operational risk and complex system behavior into decisions that engineering teams and senior stakeholders can act on.
+### Guardrailed Agentic Incident Systems — SRE CortexAI & SREFlow
+Python, MCP, LangGraph. Supervisor plus 7 specialist agents. 22-tool MCP server. Namespace isolation, confidence-gated fallback, controlled writes, PostgreSQL audit ledger. RCA 45–60 min → ~7 min. 60% MTTR reduction. Investigations under 2 minutes. More than 50% org adoption. Milvus RAG.
 
-## Technical focus
+### Telemetry Forensics & Observability-as-Code
+Multi-layer latency decomposition cutting server upload time 54–72% via REST → Java MTOM. Python/Instana API audit of 584 alerts and 816 synthetics reaching 85% coverage. 4 Grafana dashboards-as-code / 48 panels and 54 Loki alerts. Portfolio mean MTTD 8.8h → 2.4h; change-caused incidents 56.6% → 42.4%. Argo CD / Tekton GitOps and Blue-Green DNS-revert rollback. Multi-region DR across AWS and IBM Cloud.
 
-**Reliability:** SLI/SLO, error budgets, incident command, root-cause analysis,
-postmortems, resilience, disaster recovery, capacity planning, performance
-engineering, production readiness, and security remediation
+## Technical stack
 
-**Cloud and platforms:** IBM Cloud, AWS, Kubernetes, Red Hat OpenShift, Linux,
-Docker, Helm, and distributed multi-tenant SaaS systems
+**Languages and services:** Python, asyncio/aiohttp, FastAPI, Bash, Java, SQL  
+**Platforms:** Kubernetes, OpenShift (ROSA/ROKS), Argo CD, Tekton, AWS, IBM Cloud  
+**Observability:** Instana, Prometheus, Grafana, Loki, OpenSearch  
+**Agentic systems:** LangGraph, MCP, Milvus  
+**Data and messaging:** PostgreSQL, MongoDB Atlas, Redis, Amazon MSK/Kafka
 
-**Infrastructure and delivery:** Terraform, Ansible, Argo CD, GitOps, CI/CD,
-infrastructure as code, configuration automation, and self-service platforms
+## Certifications and recognition
 
-**Observability:** Instana, Prometheus, Grafana, Loki, OpenSearch, Jaeger,
-CloudWatch, PagerDuty, metrics, logs, traces, alerting, and synthetic monitoring
-
-**Software and data:** Go, Python, Bash, Jinja, HCL, JavaScript/TypeScript, Java,
-SQL, FastAPI, Flask, PostgreSQL, MongoDB, Redis, DB2, and Kafka
-
-**AI engineering:** multi-agent orchestration, Model Context Protocol (MCP),
-retrieval-augmented generation (RAG), vector search, LLM integration, watsonx
-Orchestrate, Watson ADK, and Milvus
-
-**Enterprise platforms:** content services, workflow automation, decision
-management, document processing, application servers, and enterprise integration
-patterns
-
-## Recognition
-
-- IBM Entrepreneur Award (2025)
-- IBM Client and Partner Success Award (2024)
-- Watson Code Assistant Drive recognition (2025)
-- IBM SRE-AI Guild Selected Project (2025)
+- CKA (The Linux Foundation)
+- Claude Certified Architect - Foundations
+- IBM Cloud Pak for Automation Architect
+- IBM Entrepreneur Award (2nd Place, 2025)
+- IBM SRE-AI Guild Selected Project
+- IBM Client & Partner Success Award
+- IBM Outstanding Technical Achievement Award
 - IBM Mentor Badge
-- IBM Outstanding Technical Achievement Award (OTAA)
-- Business Automation Recognition Award
-- Bank of America Award of Excellence and Best Performer Award
